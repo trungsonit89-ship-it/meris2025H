@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#09050d">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="Một tấm thiệp Giáng Sinh nhỏ xinh dành riêng cho bạn.">
+  <title>Merry Christmas — Một lời chúc dành cho bạn</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <!-- Màn hình nhập mật khẩu -->
+    <section class="gate" id="gate" aria-labelledby="gate-title">
+      <div class="gate-stars" aria-hidden="true"></div>
+      <div class="gate-card">
+        <div class="gate-icon" aria-hidden="true">✧</div>
+        <p class="eyebrow">A LITTLE CHRISTMAS SURPRISE</p>
+        <h1 id="gate-title">Có một lời chúc<br>đang chờ bạn</h1>
+        <p class="gate-copy">Nhập mật khẩu để mở tấm thiệp nhỏ này nhé.</p>
+        <form id="pass-form" autocomplete="off">
+          <label class="sr-only" for="passcode">Mật khẩu</label>
+          <input
+            id="passcode"
+            name="passcode"
+            type="password"
+            inputmode="numeric"
+            pattern="[0-9]*"
+            maxlength="6"
+            placeholder="Nhập mật khẩu gồm 6 số"
+            autocomplete="one-time-code"
+            aria-describedby="pass-error"
+            required
+          >
+          <p class="pass-error" id="pass-error" role="status" aria-live="polite"></p>
+          <button class="open-button" type="submit">
+            <span>Mở lời chúc</span><span aria-hidden="true">♡</span>
+          </button>
+        </form>
+        <p class="gate-foot">made with a little warmth <span>✦</span></p>
+      </div>
+    </section>
+
+    <!-- Khung cảnh Noel -->
+    <section class="christmas-scene" id="scene" aria-label="Khung cảnh Giáng Sinh">
+      <div class="room-glow" aria-hidden="true"></div>
+      <div class="stars" id="stars" aria-hidden="true"></div>
+      <div class="snow-layer" id="snow" aria-hidden="true"></div>
+      <div class="floor" aria-hidden="true"></div>
+
+      <div class="window scene-piece" aria-hidden="true">
+        <div class="window-glass"><i></i><i></i><i></i><i></i></div>
+        <div class="window-sill"></div>
+      </div>
+
+      <div class="fireplace scene-piece" aria-hidden="true">
+        <div class="mantel"><span class="candle candle-left"></span><span class="candle candle-right"></span></div>
+        <div class="stockings"><span></span><span></span><span></span><span></span></div>
+        <div class="firebox"><div class="flame"></div><div class="flame-core"></div></div>
+        <div class="hearth"></div>
+      </div>
+
+      <div class="wreath scene-piece" aria-hidden="true">
+        <div class="wreath-ring"></div><div class="wreath-bow"></div>
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+
+      <div class="tree scene-piece" aria-hidden="true">
+        <div class="tree-star">✦</div>
+        <div class="tree-layer layer-one"></div>
+        <div class="tree-layer layer-two"></div>
+        <div class="tree-layer layer-three"></div>
+        <div class="tree-layer layer-four"></div>
+        <div class="tree-trunk"></div>
+        <div class="tree-lights"></div>
+        <div class="gift gift-one"></div><div class="gift gift-two"></div><div class="gift gift-three"></div>
+      </div>
+
+      <div class="greeting-title" aria-hidden="true">Merry Christmas</div>
+
+      <article class="letter" id="letter" aria-label="Lời chúc Giáng Sinh">
+        <div class="paper-back"></div>
+        <div class="paper">
+          <div class="paperclip" aria-hidden="true"></div>
+          <div class="sticky-heart" aria-hidden="true">♥</div>
+          <div class="holes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="letter-content">
+            <h2>merry christmas <span aria-hidden="true">🥹</span></h2>
+            <p class="wish-line" id="wish-1"></p>
+            <p class="wish-line" id="wish-2"></p>
+            <p class="wish-line" id="wish-3"></p>
+            <p class="wish-line" id="wish-4"></p>
+            <p class="wish-line" id="wish-5"></p>
+            <p class="wish-signoff" id="wish-6"></p>
+          </div>
+        </div>
+      </article>
+
+<div class="music-panel">
+  <div class="music-heading">
+    <div class="music-note">♫</div>
+    <div>
+      <strong>Christmas Melody</strong>
+      <small>Nhạc dành riêng cho bạn ♡</small>
+    </div>
+  </div>
+
+  <audio
+    id="background-music"
+    src="./music/christmas.mp3"
+    preload="auto"
+    loop>
+  </audio>
+</div>
+
+      <button class="replay-button" id="replay" type="button" aria-label="Mở lại lời chúc">↻ <span>Mở lại thiệp</span></button>
+      <div class="scene-caption" aria-hidden="true">made for a cozy little christmas <span>✦</span></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
