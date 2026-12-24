@@ -1,5 +1,5 @@
 // Mật khẩu ở phía trình duyệt chỉ là lớp mở thiệp vui vẻ, không phải bảo mật thực sự.
-const PASSCODE = '260703';
+const PASSCODE = '221001';
 
 const gate = document.getElementById('gate');
 const scene = document.getElementById('scene');
@@ -11,12 +11,12 @@ const music = document.getElementById('background-music');
 const musicStatus = document.getElementById('music-status');
 
 const wishes = [
-  { id: 'wish-1', text: '写给正在读这封信的你 ♡!' },
-  { id: 'wish-2', text: '趁着这个温馨的圣诞节，我想送给你几句简单却真诚的祝福。.' },
-  { id: 'wish-3', text: '愿这个圣诞节为你带来平安、温暖与许多简单而美好的快乐。愿你始终拥有灿烂的笑容，被温柔以待，被珍惜和善意包围，收获所有值得拥有的美好。' },
-  { id: 'wish-4', text: '愿未来的日子对你温柔一些，愿所有烦恼都慢慢消散，愿那些藏在心底的小小期待，终有一天都能成为现实。' },
-  { id: 'wish-5', text: '也许我还不了解你的所有快乐与忧愁，但我依然希望你能一直幸福。不只是这个圣诞节，而是往后的每一个平凡日子。' },
-  { id: 'wish-6', text: '愿你圣诞平安，岁岁欢喜。♡' }
+  { id: 'wish-1', text: 'To you, the one reading this letter ♡.'},
+  { id: 'wish-2', text: 'During this warm and beautiful Christmas season, I would like to send you a few simple yet heartfelt wishes.'},
+  { id: 'wish-3', text: 'May this Christmas bring you peace, warmth, and many little moments of happiness. May you always have a radiant smile, be treated with kindness, surrounded by love and appreciation, and receive all the beautiful things you truly deserve.'},
+  { id: 'wish-4', text: 'May the days ahead be gentler with you. May all your worries slowly fade away, and may the little wishes hidden deep in your heart come true someday.'},
+  { id: 'wish-5', text: 'Perhaps I dont know all your joys and sorrows, but I sincerely hope that you will always be happy. I hope your happiness lasts not only throughout this Christmas season but also through every ordinary day that follows.'},
+  { id: 'wish-6', text: 'Wishing you a peaceful Christmas and happiness in every year to come. ❤️'},
 ];
 
 let hasOpened = false;
